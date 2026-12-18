@@ -1,4 +1,4 @@
-# <strong>那些需要最高法院来判决的常识</strong><strong> （三）</strong>
+# <strong>那些需要最高法院来判决的常识</strong><strong>（三）</strong>
 
 ![01.png](images/01.png)
 
