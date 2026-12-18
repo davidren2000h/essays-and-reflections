@@ -1,4 +1,4 @@
-# <strong>那些需要最高法院来判决的常识（6）</strong>
+# <strong>那些需要最高法院来判决的常识（六）</strong>
 
 ## <strong>前言</strong>
 
