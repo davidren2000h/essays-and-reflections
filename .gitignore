@@ -1,0 +1,18 @@
+# Original Word files and Word lock files
+*.docx
+*.doc
+~$*
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Temporary and operating system files
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini
