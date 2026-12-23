@@ -75,7 +75,7 @@ Gorsuch的这份判决体现了美国司法实践中的文本主义（Textualism
 
 不过，由于这个案件属于新鲜出炉，这两条争议还没有后续。按照[最高法院规则第45条](https://www.supremecourt.gov/filingandrules/2026RulesoftheCourt_WEB.pdf)，通常要等判决作出32天后，法院才会把判决副本送交第六巡回上诉法院。[案件记录](https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-459.html)。所以这两项争议的结果，还得等下级法院继续审理。
 
-## **庭审花絮**
+## **五、庭审花絮**
 
 2026年10月14日，美国最高法院就Salazar v. Paramount Global一案举行了口头辩论。这场持续约一个半小时的辩论多次引发哄堂大笑。为了讨论一部保护视频观看隐私的法律，双方律师和大法官谈到了加油站的寿司、Chick-fil-A的鸡肉三明治、女子摔跤，甚至还顺便调侃了一下美国职业橄榄球联盟（NFL）的芝加哥熊队。
 
