@@ -33,4 +33,4 @@
 
 ### 社会与法律
 
-- [那些需要最高法院来判决的常识（七篇）](society/supreme-court/README.md)
+- [那些需要最高法院来判决的常识](society/supreme-court/README.md)
